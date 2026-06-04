@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="lv">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>TīrRīga – Profesionāla tīrīšana mājām un auto</title>
+        <link rel="icon" href="images/favicon.png" type="image/png">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer">
+        <link rel="stylesheet" href="style.css">
+        <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+        <script src="reviews.js"></script>
+        <script src="script.js"></script>
+    </head>
+    <body>
+        <header>
+            <a href="#" class="logo"><img src="images/logo.png" alt="TīrRīga Logo"></a>
+
+            <nav>
+                <ul class="flex-list">
+                    <li><a href="#services">Pakalpojumi</a></li>
+                    <li><a href="#gallery">Galerija</a></li>
+                    <li><a href="#reviews">Atsauksmes</a></li>
+                    <li><a href="#contacts">Kontakti</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <section id="short-banner">
+            <div class="background-overlay"></div>
+
+            <div id="short-banner-content">
+                <h1>Atjauno svaigumu ar TīrRīga!</h1>
+                <h2>Profesionāls tīrīšanas serviss, kas rūpējas par katru detaļu</h2>
+
+                <ul>
+                    <li><i class="fa-solid fa-circle-check fa-beat-fade"></i>Kvalitātīva tehnika un līdzekļi</li>
+                    <li><i class="fa-solid fa-circle-check fa-beat-fade"></i>Pieredzējuši speciālisti</li>
+                    <li><i class="fa-solid fa-circle-check fa-beat-fade"></i>Ātra izpilde un izbraukšana pie klienta</li>
+                    <li><i class="fa-solid fa-circle-check fa-beat-fade"></i>Pieejamās cenas un individuāla pieeja</li>
+                </ul>
+
+                <p><i class="fa-solid fa-location-dot"></i>Rīga un apkārtne</p>
+                <a href="#services" class="btn">Uzzināt vairāk</a>
+            </div>
+        </section>
+
+        <section id="services">
+            <h2>Pakalpojumi</h2>
+
+            <div id="service-list">
+                <div class="service-card">
+                    <img src="images/furniture_cleaning.jpg" alt="Mīksto mēbeļu ķīmiskā tīrīšana">
+                    <h3 class="additional-info">Mīksto mēbeļu ķīmiskā tīrīšana</h3>
+                    <p>(dīvāni, krēsli, matrači)</p>
+                    <p>no 15€</p>
+                </div>
+
+                <div class="service-card">
+                    <img src="images/auto_cleaning.jpg" alt="Auto salona ķīmiskā tīrīšana">
+                    <h3 class="additional-info">Auto salona ķīmiskā tīrīšana</h3>
+                    <p>(sēdekļi, griesti, bagāžnieks)</p>
+                    <p>60€</p>
+                </div>
+
+                <div class="service-card">
+                    <img src="images/floor_cleaning.jpg" alt="Paklāju un grīdas tīrīšana">
+                    <h3>Paklāju un grīdas tīrīšana</h3>
+                    <p>4€/m<sup>2</sup></p>
+                </div>
+
+                <div class="service-card">
+                    <img src="images/window_cleaning.jpg" alt="Logu un vitrīnu mazgāšana">
+                    <h3>Logu un vitrīnu mazgāšana</h3>
+                    <p>2€/m<sup>2</sup></p>
+                </div>
+
+                <div class="service-card">
+                    <img src="images/smell_cleaning.jpg" alt="Traipu, smaku un alergēnu noņemšana">
+                    <h3>Noturīgu smaku noņemšana</h3>
+                    <p>15€</p>
+                </div>
+
+                <div class="service-card">
+                    <img src="images/eco_cleaning.jpg" alt="Eko tīrīšana">
+                    <h3 class="additional-info">Eko tīrīšana</h3>
+                    <p>Droši bērniem un mājdzīvniekiem</p>
+                    <p>0€</p>
+                </div>
+            </div>
+
+            <h3 id="advanced-price-list-label">Mīksto mēbeļu tīrīšanas papildināts cenrādis</h3>
+
+            <div class="table-container">
+                <table id="advanced-price-list">
+                    <thead>
+                        <tr>
+                            <th>Mēbele</th>
+                            <th>Cena</th>
+                            <th>Kas ietilpst cenā</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        <tr>
+                            <td>Dīvāns</td>
+                            <td>35€</td>
+                            <td>
+                                <ol>
+                                    <li>Putekļu izsūkšana</li>
+                                    <li>Traipu apstrāde</li>
+                                    <li>Dziļā mitrā tīrīšana</li>
+                                </ol>
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td>Krēsls</td>
+                            <td>15€</td>
+                            <td>
+                                <ol>
+                                    <li>Auduma tīrīšana</li>
+                                    <li>Roku balsti</li>
+                                    <li>Sēžamā daļa</li>
+                                </ol>
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td>Matracis (viena puse)</td>
+                            <td>35€</td>
+                            <td rowspan="2" class="rowspanned-table-content">
+                                <ol>
+                                    <li>Putekļu ērcīšu samazināšana</li>
+                                    <li>Sviedru un traipu tīrīšana</li>
+                                    <li>Antibakteriāla apstrāde</li>
+                                </ol>
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td>Matracis (abas puses)</td>
+                            <td>60€</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section id="gallery">
+            <div id="gallery-header">
+                <h2>Foto galerija</h2>
+                <p>Telpas <b>pirms</b> un <b>pēc</b> mūsu veiktās tīrīšanas</p>    
+            </div>
+
+            <div id="gallery-content">
+                <div class="background-overlay"></div> 
+
+                <button class="btn prev"><i class="fa-solid fa-chevron-left"></i></button>
+
+                <div id="gallery-carousel">
+                    <div class="gallery-card">
+                        <div class="gallery-images">
+                            <div>
+                                <h2>Pirms</h2>
+                                <img src="images/example1_before.jpg" alt="Pirms">
+                            </div>
+                            <i class="fa-solid fa-angles-right"></i>
+                            <div>
+                                <h2>Pēc</h2>
+                                <img src="images/example1_after.jpg" alt="Pēc">
+                            </div>
+                        </div>
+                        <p>Veikals</p>
+                    </div>
+
+                    <div class="gallery-card">
+                        <div class="gallery-images">
+                            <div>
+                                <h2>Pirms</h2>
+                                <img src="images/example2_before.jpg" alt="Pirms">
+                            </div>
+                            <i class="fa-solid fa-angles-right"></i>
+                            <div>
+                                <h2>Pēc</h2>
+                                <img src="images/example2_after.jpg" alt="Pēc">
+                            </div>
+                        </div>
+                        <p>Dzīvoklis</p>
+                    </div>
+
+                    <div class="gallery-card">
+                        <div class="gallery-images">
+                            <div>
+                                <h2>Pirms</h2>
+                                <img src="images/example3_before.jpg" alt="Pirms">
+                            </div>
+                            <i class="fa-solid fa-angles-right"></i>
+                            <div>
+                                <h2>Pēc</h2>
+                                <img src="images/example3_after.jpg" alt="Pēc">
+                            </div>
+                        </div>
+                        <p>Birojs centra rajonā</p>
+                    </div>
+                </div>
+
+                <button class="btn next"><i class="fa-solid fa-chevron-right"></i></button>
+            </div>
+        </section>
+
+        <section id="reviews">
+            <h2>Atsauksmes</h2>
+
+            <div id="review-list"></div>
+
+            <a class="btn" id="open-popup-window">Pievienot savu atsauksmi</a>
+        </section>
+
+        <section id="contacts">
+            <div class="contacts-column">
+                <h2>Kā mūs atrast?</h2>
+                
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1153.830701747289!2d24.20508514272615!3d56.912090511654526!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x46eed20d8ea22aab%3A0x27ea3cd8c2e8de58!2sKrustpils%20iela%2075%2C%20Latgales%20priek%C5%A1pils%C4%93ta%2C%20R%C4%ABga%2C%20LV-1057!5e0!3m2!1sru!2slv!4v1768159766858!5m2!1sru!2slv" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+
+            <div class="contacts-column">
+                <h2>Sazinieties ar mums!</h2>
+                <p>E-pasts: <i>example@email.lv</i></p>
+                <p>Telefons: <i>29999999</i></p>
+
+                <ul class="flex-list">
+                    <li><a href="#" target="_blank" aria-label="Social Icon"><i class="fab fa-facebook"></i></a></li>
+                    <li><a href="#" target="_blank" aria-label="Social Icon"><i class="fab fa-instagram"></i></a></li>
+                    <li><a href="#" target="_blank" aria-label="Social Icon"><i class="fab fa-whatsapp"></i></a></li>
+                    <li><a href="#" target="_blank" aria-label="Social Icon"><i class="fab fa-telegram"></i></a></li>
+                </ul>
+            </div>
+        </section>
+
+        <footer>
+            <p>© 2026, SIA "TīrRīga"</p>
+        </footer>
+    </body>
+</html>
